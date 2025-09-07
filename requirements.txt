@@ -1,0 +1,21 @@
+# Core
+python>=3.10
+
+# LangChain stack
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-openai
+langgraph
+
+# Data & vector store
+datasets==3.6.0
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+huggingface-hub
+
+# Utils
+tqdm
